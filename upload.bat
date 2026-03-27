@@ -22,7 +22,7 @@ git commit -m "Auto update mods: %date% %time%"
 
 echo [+] Pushing to GitHub...
 :: السطر ده بيرفع الحاجات الجديدة بس على جيت هاب
-git push
+git push -u origin main
 
 echo.
 echo ✅ All changes pushed successfully!
