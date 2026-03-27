@@ -5,45 +5,112 @@
 [Info   :   BepInEx] System platform: Bits64, Windows
 [Message:   BepInEx] Preloader started
 [Info   :   BepInEx] Loaded 1 patcher method from [BepInEx.Preloader 5.4.23.5]
+[Info   :   BepInEx] Loaded 1 patcher method from [BepInEx.MonoMod.AutoHookGenPatcher 1.0.9.0]
+[Info   :   BepInEx] Loaded 1 patcher method from [Hamunii.DetourContext.Dispose_Fix 1.0.7.0]
 [Info   :   BepInEx] Loaded 1 patcher method from [0.com.github.MonoDetour.BepInEx.5 0.7.13.0]
+[Info   :   BepInEx] Loaded 1 patcher method from [FixPluginTypesSerialization 1.0.0.0]
 [Info   :   BepInEx] Loaded 1 patcher method from [BepInEx.MonoMod.HookGenPatcher 1.2.1.0]
-[Info   :   BepInEx] 3 patcher plugins loaded
+[Info   :   BepInEx] 6 patcher plugins loaded
 [Info   :   Console] [MonoMod] 
 [Info   :   Console] Reading input file into module.
-[Info   :HookGenPatcher] Starting HookGenerator
-[Info   :HookGenPatcher] Done.
+[Info   :AutoHookGenPatcher] [RunHookGen] Starting HookGenerator for MMHOOK_com.willis.lc.lethalsettings.dll
 [Info   :   Console] [MonoMod] 
 [Info   :   Console] Reading input file into module.
-[Info   :HookGenPatcher] Starting HookGenerator
-[Info   :HookGenPatcher] Done.
+[Info   :   Console] [MonoMod] 
+[Info   :AutoHookGenPatcher] [RunHookGen] Starting HookGenerator for MMHOOK_Unity.Netcode.Runtime.dll
+[Info   :   Console] Reading input file into module.
+[Info   :AutoHookGenPatcher] [RunHookGen] Starting HookGenerator for MMHOOK_DissonanceVoip.dll
 [Info   :   Console] [MonoMod] 
 [Info   :   Console] Reading input file into module.
-[Info   :HookGenPatcher] Starting HookGenerator
-[Info   :HookGenPatcher] Done.
-[Info   :   Console] [MonoMod] 
-[Info   :   Console] Reading input file into module.
-[Info   :HookGenPatcher] Starting HookGenerator
-[Info   :HookGenPatcher] Done.
-[Info   :   Console] [MonoMod] 
-[Info   :   Console] Reading input file into module.
-[Info   :HookGenPatcher] Starting HookGenerator
-[Info   :HookGenPatcher] Done.
-[Info   :   Console] [MonoMod] 
-[Info   :   Console] Reading input file into module.
-[Info   :HookGenPatcher] Starting HookGenerator
-[Info   :HookGenPatcher] Done.
+[Info   :AutoHookGenPatcher] [RunHookGen] Starting HookGenerator for MMHOOK_Assembly-CSharp.dll
+[Info   :AutoHookGenPatcher] [RunHookGen] HookGen done for MMHOOK_com.willis.lc.lethalsettings.dll
+[Info   :AutoHookGenPatcher] [RunHookGen] HookGen done for MMHOOK_DissonanceVoip.dll
+[Info   :AutoHookGenPatcher] [RunHookGen] HookGen done for MMHOOK_Unity.Netcode.Runtime.dll
+[Info   :AutoHookGenPatcher] [RunHookGen] HookGen done for MMHOOK_Assembly-CSharp.dll
+[Info   :HookGenPatcher] Previous MMHOOK location found. Using that location to save instead.
+[Info   :HookGenPatcher] Already ran for this version, reusing that file.
+[Info   :HookGenPatcher] Previous MMHOOK location found. Using that location to save instead.
+[Info   :HookGenPatcher] Already ran for this version, reusing that file.
+[Info   :HookGenPatcher] Previous MMHOOK location found. Using that location to save instead.
+[Info   :HookGenPatcher] Already ran for this version, reusing that file.
+[Info   :HookGenPatcher] Previous MMHOOK location found. Using that location to save instead.
+[Info   :HookGenPatcher] Already ran for this version, reusing that file.
+[Info   :HookGenPatcher] Previous MMHOOK location found. Using that location to save instead.
+[Info   :HookGenPatcher] Already ran for this version, reusing that file.
+[Info   :HookGenPatcher] Previous MMHOOK location found. Using that location to save instead.
+[Info   :HookGenPatcher] Already ran for this version, reusing that file.
+[Info   :FixPluginTypesSerialization] Running under Unity v2022.3.62
+[Info   :FixPluginTypesSerialization] Found offsets for current version, using them.
 [Info   :   BepInEx] Patching [UnityEngine.CoreModule] with [BepInEx.Chainloader]
 [Message:   BepInEx] Preloader finished
 [Message:   BepInEx] Chainloader ready
 [Message:   BepInEx] Chainloader started
-[Info   :   BepInEx] 5 plugins to load
+[Debug  :   BepInEx] Skipping loading E:\Games\new\Lethal Company\BepInEx\plugins\qwbarch-MirageCore\onnxruntime.dll because it's not a valid .NET assembly. Full error: Format of the executable (.exe) or library (.dll) is invalid.
+[Debug  :   BepInEx] Skipping loading E:\Games\new\Lethal Company\BepInEx\plugins\qwbarch-MirageCore\onnxruntime_providers_shared.dll because it's not a valid .NET assembly. Full error: Format of the executable (.exe) or library (.dll) is invalid.
+[Debug  :   BepInEx] Skipping loading E:\Games\new\Lethal Company\BepInEx\plugins\qwbarch-MirageCore\SileroVAD.API.dll because it's not a valid .NET assembly. Full error: Format of the executable (.exe) or library (.dll) is invalid.
+[Debug  :   BepInEx] Skipping loading E:\Games\new\Lethal Company\BepInEx\plugins\qwbarch-OpusDotNet\opus.dll because it's not a valid .NET assembly. Full error: Format of the executable (.exe) or library (.dll) is invalid.
+[Info   :   BepInEx] 23 plugins to load
 [Info   :   BepInEx] Loading [Lethal Company Input Utils 0.7.12]
 [Info   :Lethal Company Input Utils] Registered InputUtilsExtendedMouse Layout Override!
 [Info   :Lethal Company Input Utils] InputUtils 0.7.12 has finished loading!
+[Info   :   BepInEx] Loading [RuntimeNetcodeRPCValidator 0.2.5]
+[Info   :   BepInEx] Loading [BetterEmotes 1.5.8]
+[Info   :BetterEmotes] BetterEmotes loading...
+[Info   :RuntimeNetcodeRPCValidator] Patched 1 ServerRPC & 1 ClientRPC on NetworkBehaviour SignEmoteText.
+[Info   :RuntimeNetcodeRPCValidator] Patched 1 ServerRPC & 1 ClientRPC on NetworkBehaviour SyncAnimatorToOthers.
+[Info   :RuntimeNetcodeRPCValidator] Patched 2 ServerRPCs & 2 ClientRPCs on NetworkBehaviour SyncVRState.
+[Info   :RuntimeNetcodeRPCValidator] Successfully registered first patch for type PlayerControllerB.Awake | Triggered by BetterEmotes
+[Info   :BetterEmotes] BetterEmotes loaded
+[Info   :   BepInEx] Loading [Mask Fixes 1.5.2]
+[Debug  :Mask Fixes] Transpiler (Mimic stun): Roll 40% chance to sprint only once
+[Debug  :Mask Fixes] Transpiler (Mimic AI): Cache elevator script
+[Debug  :Mask Fixes] Transpiler (Mimic kill): Spawn body
+[Info   :Mask Fixes] Mask Fixes v1.5.2 loaded
+[Info   :   BepInEx] Loading [LethalSettings 1.4.1]
 [Info   :   BepInEx] Loading [LethalLib 1.1.1]
 [Info   : LethalLib] LethalLib loaded!!
+[Info   :   BepInEx] Loading [Locker 1.6.2]
+[Info   :    Locker] Loaded asset bundle from path: E:\Games\new\Lethal Company\BepInEx\plugins\zealsprince-Locker\Locker
+[Debug  :    Locker] Found asset: assets/exported/locker/enemies/locker.prefab
+[Debug  :    Locker] Found asset: assets/exported/locker/enemies/lockerenemy.asset
+[Debug  :    Locker] Found asset: assets/exported/locker/enemies/lockerkeyword.asset
+[Debug  :    Locker] Found asset: assets/exported/locker/enemies/lockerterminalnode.asset
+[Info   :   BepInEx] Loading [MaxWasUnavailable.LethalModDataLib 1.2.2]
+[Debug  :MaxWasUnavailable.LethalModDataLib] Patching...
+[Debug  :MaxWasUnavailable.LethalModDataLib] Patched!
+[Info   :MaxWasUnavailable.LethalModDataLib] Plugin MaxWasUnavailable.LethalModDataLib is loaded!
+[Info   :   BepInEx] Loading [LethalLevelLoader 1.6.8]
+[Info   :LethalLevelLoader] LethalLevelLoader loaded!!
+[Info   :LethalLevelLoader] evaisa.lethallibfound, enabling compatability patches.
+[Info   :LethalLevelLoader] Config Level Set As: User
+[Info   :LethalLevelLoader] LethalBundleManger: Starting!
+[Info   :LethalLevelLoader] LethalBundleManger: Now Loading Bundles!
+[Info   :   BepInEx] Loading [Dungeon Generation Plus 1.4.1]
+[Info   :dev.ladyalice.dungenplus] Plugin Dungeon Generation Plus has been added!
+[Debug  :dev.ladyalice.dungenplus] Loading resource DunGenPlus.dungen
+[Debug  :dev.ladyalice.dungenplus] Loading asset DevDebug
+[Info   :   BepInEx] Loading [Dungeon Generation Plus Loadstone Patch 1.0.0]
+[Info   :   BepInEx] Loading [JLL 1.9.9]
+[Info   :JacobG5.JLL] Skipping Netcode Class
+[Info   :JacobG5.JLL] Skipping Netcode Class
+[Info   :JacobG5.JLL] Netcode Successfully Patched!
+[Info   :JacobG5.JLL] JLL Logging Level set to: User
+[Info   :JacobG5.JLL] [User] Searching for Bundles and JSONs....
+[Info   :JacobG5.JLL] [User] Finished reading 2 files.
+[Info   :   BepInEx] Loading [JLLItemModule 1.3.5]
+[Info   :JacobG5.JLL] Netcode Successfully Patched!
+[Info   :   BepInEx] Loading [WesleyMoonScripts 1.1.6]
+[Info   :JacobG5.WesleyMoonScripts] Netcode Successfully Patched!
 [Info   :   BepInEx] Loading [FootballEntity 1.1.13]
+[Warning:  HarmonyX] AccessTools.GetTypesFromAssembly: assembly FootballEntity, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null => System.Reflection.ReflectionTypeLoadException: Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown.
+Could not load type of field 'Kittenji.FootballEntity.Compatibility.CustomEmotesAPI_Compatibility+<>O:<0>__OnAnimChanged' (0) due to: Could not load file or assembly 'LethalEmotesAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+  at (wrapper managed-to-native) System.Reflection.Assembly.GetTypes(System.Reflection.Assembly,bool)
+  at System.Reflection.Assembly.GetTypes () [0x00000] in <1071a2cb0cb3433aae80a793c277a048>:IL_0000 
+  at HarmonyLib.AccessTools.GetTypesFromAssembly (System.Reflection.Assembly assembly) [0x0000d] in <474744d65d8e460fa08cd5fd82b5d65f>:IL_000D 
+System.TypeLoadException: Could not load type of field 'Kittenji.FootballEntity.Compatibility.CustomEmotesAPI_Compatibility+<>O:<0>__OnAnimChanged' (0) due to: Could not load file or assembly 'LethalEmotesAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
 [Info   : Unity Log] [F] Loaded.
+[Info   :   BepInEx] Loading [Mirage.Core 1.0.4]
+[Info   :   BepInEx] Loading [Mirage 1.28.0]
 [Info   :   BepInEx] Loading [LethalPhones 1.3.20]
 [Info   :LethalPhones] Loading LethalPhones Version 1.3.20
 [Info   :LethalPhones] Loading Assets...
@@ -118,6 +185,7 @@
 [Info   :LethalPhones] Applying patches...
 [Info   :LethalPhones] Patches applied
 [Info   :LethalPhones] Setting up AudioSource Hook
+[Info   :LethalPhones] Loaded Mirage Compatability
 [Info   :   BepInEx] Loading [MoreCompany 1.12.0]
 [Info   :MoreCompany] Loading MoreCompany...
 [Info   :MoreCompany] Loading SETTINGS...
@@ -147,12 +215,640 @@
 [Info   :MoreCompany] Loaded cosmetic: builtin.watch from bundle: morecompany.cosmetics
 [Info   :MoreCompany] Loading USER COSMETICS...
 [Info   :MoreCompany] Loaded MoreCompany FULLY
+[Info   :   BepInEx] Loading [Wesley's interior shenanigans 1.0.0]
+[Error  :The man in the rubber rooms] You made a mistake.. but it's fine.. the world will survive.. I think..
+[Error  :The man in the rubber rooms] Maybe not.
+[Info   :   BepInEx] Loading [WaterAssetRestorer 1.0.2]
+[Debug  :WaterAssetRestorer] Patching...
+[Debug  :WaterAssetRestorer] Finished patching!
+[Info   :WaterAssetRestorer] Sniper1_1.WaterAssetRestorer v1.0.2 has loaded!
+[Info   :WaterAssetRestorer] "When you want something you don't have, W.A.R. can get it!" - idk, someone probably
+[Info   :   BepInEx] Loading [MaskedInvisFix 0.0.2]
+[Debug  :MaskedInvisFix] Patching...
+[Debug  :MaskedInvisFix] Finished patching!
+[Info   :MaskedInvisFix] VirusTLNR.MaskedInvisFix v0.0.2 has loaded!
+[Info   :   BepInEx] Loading [OpenBodyCams 3.0.11]
+[Info   :OpenBodyCams] Successfully loaded OpenBodyCams assets.
+[Info   :OpenBodyCams] Last config version is 2.0.0.
+[Info   :OpenBodyCams] Registered body cam unlockable for 200 credits.
+[Info   :OpenBodyCams] Patched MoreCompany to spawn cosmetics on the local player.
+[Info   :OpenBodyCams] MoreCompany compatibility mode is enabled.
 [Message:   BepInEx] Chainloader startup complete
+[Info   :LethalLevelLoader] enemyvariantsp2.lethalbundle Loaded (5.44s)!
+[Info   :LethalLevelLoader] enemyvariants3.lethalbundle Loaded (5.67s)!
+[Info   :LethalLevelLoader] enemyvariantspart4.lethalbundle Loaded (5.93s)!
+[Info   :LethalLevelLoader] greenhouseinterior.lethalbundle Loaded (6.65s)!
+[Warning: Unity Log] The referenced script (WesleysRandomThings.Shenanigans.Arachnohead) on this Behaviour is missing!
+[Warning: Unity Log] The referenced script on this Behaviour (Game Object 'Arachnohead') is missing!
+[Info   :LethalLevelLoader] enemyvariants.lethalbundle Loaded (6.73s)!
+[Info   :LethalLevelLoader] fracturedcomplex.lethalbundle Loaded (7.35s)!
+[Info   :LethalLevelLoader] sewers.lethalbundle Loaded (7.56s)!
+[Info   :LethalLevelLoader] atlanticdungeoninterior.lethalbundle Loaded (8.14s)!
+[Info   :LethalLevelLoader] extendedmineshaft.lethalbundle Loaded (8.52s)!
+[Info   :LethalLevelLoader] storeinterior.lethalbundle Loaded (9.37s)!
+[Info   :LethalLevelLoader] spookymanor.lethalbundle Loaded (9.77s)!
+[Info   :LethalLevelLoader] expandedfacility.lethalbundle Loaded (10.23s)!
+[Info   :LethalLevelLoader] toystoreinterior.lethalbundle Loaded (12.50s)!
+[Info   :LethalLevelLoader] therubberrooms.lethalbundle Loaded (13.74s)!
+[Warning: Unity Log] The referenced script (LethalToolbox.ApparatusTakenEvent) on this Behaviour is missing!
+[Warning: Unity Log] The referenced script on this Behaviour (Game Object 'Teleporter') is missing!
+[Info   :LethalLevelLoader] grandarmoryinterior.lethalbundle Loaded (15.05s)!
+[Info   :LethalLevelLoader] museuminterior.lethalbundle Loaded (16.86s)!
+[Info   :LethalLevelLoader] Finished Processing Bundles!
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Atlanticdungeoninterior.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: AquaticDungeonMod
+[Info   :dev.ladyalice.dungenplus] Added DunGenExtender asset for AquaticDungeonFlow
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Expandedfacility.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: ExpandedFacilityMod
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Extendedmineshaft.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: ExtendedMineshaftMod
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Fracturedcomplex.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: FracturedComplexMod
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Grandarmoryinterior.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: GrandArmoryMod
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Greenhouseinterior.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: GreenhouseMod
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Museuminterior.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: MuseumInteriorMod
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Sewers.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: DeepSewersMod
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Spookymanor.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: SpookyManorMod
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Storeinterior.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: StoreMod
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Therubberrooms.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: TheRubberRoomMod
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Toystoreinterior.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: ToyStoreMod
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Enemyvariants.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: HangedGirlExtendedMod
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Enemyvariants3.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: EnemyVariants3
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Enemyvariantsp2.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: EnemyVariantsMod
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Enemyvariantspart4.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: EnemyVariants3
+[Info   :JacobG5.JLL] [User] Successfully Registered 5 JLLMods and 0 LevelPropertyOverrides.
+[Info   :LethalLevelLoader] LethalBundleManger Finished Requested Load
+[Info   :LethalLevelLoader] Custom Content Processed. Unlocking Main Menu.
+[Info   :qwbarch.Mirage] Loaded settings: {
+  "localPlayerVolume": 0.5,
+  "neverDeleteRecordings": false,
+  "allowRecordVoice": true,
+  "muteVoiceMimic": false
+}
 [Info   : Unity Log] Saving changed settings
 [Info   : Unity Log] subcribing to steam callbacks
+[Info   :LethalLevelLoader] Registering Bundle Content!
+[Error  : Unity Log] NetworkPrefab (MannequinSpawnerB) has a duplicate GlobalObjectIdHash source entry value of: 0!
+[Error  : Unity Log] NetworkPrefab (MannequinSpawnerA) has a duplicate GlobalObjectIdHash source entry value of: 0!
+[Error  : Unity Log] NetworkPrefab (MannequinSpawnerC) has a duplicate GlobalObjectIdHash source entry value of: 0!
+[Info   :LethalLevelLoader] Skipped Registering 0 NetworkObjects As They Were Already Registered.
+[Info   :MaxWasUnavailable.LethalModDataLib] Registering ModDataAttribute fields...
+[Info   :MaxWasUnavailable.LethalModDataLib] Hooking up save, load and delete events...
+[Info   :MaxWasUnavailable.LethalModDataLib] ModDataHandler initialised!
+[Debug  :MaxWasUnavailable.LethalModDataLib] Loading data from file LCGeneralSaveData.moddata with key MaxWasUnavailable.LethalModDataLib.LMDLVersion...
+[Info   :MaxWasUnavailable.LethalModDataLib] No saved LethalModDataLib version found. This is normal if this is the first time you are running the game with LethalModDataLib installed.
+[Debug  :MaxWasUnavailable.LethalModDataLib] Saving data to file LCGeneralSaveData.moddata with key MaxWasUnavailable.LethalModDataLib.LMDLVersion...
 [Info   :MoreCompany] LANMenu startLAN Patched
 [Info   : Unity Log] file vers: 45 not compatible; 73
 [Info   : Unity Log] Displaying menu notification: Some of your save files may not be compatible with version 73 and may be corrupted if you play them.
 [Info   : Unity Log] Returning week num: 119
 [Info   : Unity Log] week num: 119
 [Info   :LethalPhones] Injecting phone customization menu into main menu...
+[Info   : Unity Log] host button pressed
+[Info   : Unity Log] Returning week num: 119
+[Info   : Unity Log] AAAAAA
+[Info   : Unity Log] 0
+[Info   : Unity Log] 0
+[Info   : Unity Log] AAAAAA
+[Info   : Unity Log] 0
+[Info   : Unity Log] 1
+[Info   : Unity Log] AAAAAA
+[Info   : Unity Log] 0
+[Info   : Unity Log] 2
+[Info   : Unity Log] AAAAAA
+[Info   : Unity Log] 0
+[Info   : Unity Log] -1
+[Info   : Unity Log] Returning week num: 119
+[Info   : Unity Log] host button pressed
+[Info   : Unity Log] host button pressed
+[Info   : Unity Log] Returning week num: 119
+[Info   : Unity Log] Displaying menu message
+[Info   : Unity Log] Connection approval callback! Game version of client request: 
+[Info   : Unity Log] Joining client id: 0; Local/host client id: 0
+[Info   : Unity Log] Stopped connection approval callback, as the client in question was the host!
+[Warning: Unity Log] [Netcode] You cannot decline the host connection. The connection was automatically approved.
+[Info   : Unity Log] started host!
+[Info   : Unity Log] are we in a server?: True
+[Info   : Unity Log] Lobby has been created
+[Info   :LethalLevelLoader] LethalLevelLoaderNetworkManager Spawned.
+[Info   :LethalLevelLoader] LethalLevelLoader Loaded The Following ExtendedLevels:
+1. 41 Experimentation (Vanilla)
+2. 220 Assurance (Vanilla)
+3. 56 Vow (Vanilla)
+4. 71 Gordion (Vanilla)
+5. 61 March (Vanilla)
+6. 20 Adamance (Vanilla)
+7. 85 Rend (Vanilla)
+8. 7 Dine (Vanilla)
+9. 21 Offense (Vanilla)
+10. 8 Titan (Vanilla)
+11. 68 Artifice (Vanilla)
+12. 44 Liquidation (Vanilla)
+13. 5 Embrion (Vanilla)
+
+[Info   :LethalLevelLoader] LethalLevelLoader Loaded The Following ExtendedDungeonFlows:
+1. Facility (Level1Flow) (Vanilla)
+2. Haunted Mansion (Level2Flow) (Vanilla)
+3. Facility (Level1FlowExtraLarge) (Vanilla)
+4. Facility (Level1Flow3Exits) (Vanilla)
+5. Mineshaft (Level3Flow) (Vanilla)
+6. Atlantean Citadel (AquaticDungeonFlow) (Custom)
+7. Deep Sewers (DeepSewersFlow) (Custom)
+8. Fractured Complex (FracturedComplexFlow) (Custom)
+9. Greenhouse (GreenhouseFlow) (Custom)
+10. Art Gallery (MuseumInteriorFlow) (Custom)
+11. Decrepit store (StoreFlow) (Custom)
+12. Expanded facility (ExpandedFacility) (Custom)
+13. Expanded Mineshaft (Level3ButCoolFlow) (Custom)
+14. Grand Armory (GrandArmoryFlow) (Custom)
+15. Spooky manor (SpookyManorFlow) (Custom)
+16. Rubber Rooms (RubberRoomsFlow) (Custom)
+17. Toy Store (ToystoreFlow) (Custom)
+
+[Debug  :MaxWasUnavailable.LethalModDataLib] Loading data from file LCSaveFile1.moddata with key LethalLevelLoader.LLLSaveFile.parityStepsTaken...
+[Debug  :MaxWasUnavailable.LethalModDataLib] Loading data from file LCSaveFile1.moddata with key LethalLevelLoader.LLLSaveFile.itemSaveData...
+[Debug  :MaxWasUnavailable.LethalModDataLib] Loading data from file LCSaveFile1.moddata with key LethalLevelLoader.LLLSaveFile.extendedLevelSaveData...
+[Debug  :MaxWasUnavailable.LethalModDataLib] Loading data from file LCSaveFile1.moddata with key LethalLevelLoader.LLLSaveFile.CurrentLevelName...
+[Info   :LethalLevelLoader] Initialized LLL Save File, Current Level Was: , Current Vanilla Save Is: LCSaveFile1
+[Info   :LethalLevelLoader] LethalLevelLoader Has Finished Initializing.
+[Info   : Unity Log] Weather chance: 0.04419278; 1
+[Info   :LethalLevelLoader] NetworkBundleManager Initializing.
+[Info   :LethalLevelLoader] Refeshing Loaded Bundles Status!
+[Info   :LethalLevelLoader] Sending LoadedStatus: True To Server!
+[Info   :LethalLevelLoader] LoadedStatus Is Currently: (1 / 1)
+[Debug  :Mask Fixes] Cached Comedy LOD
+[Debug  :Mask Fixes] Cached Comedy model
+[Debug  :Mask Fixes] Cached Comedy material
+[Debug  :Mask Fixes] Cached Comedy glowing eyes
+[Debug  :Mask Fixes] Cached Tragedy LOD
+[Debug  :Mask Fixes] Cached Tragedy model
+[Debug  :Mask Fixes] Cached Tragedy material
+[Debug  :Mask Fixes] Cached Tragedy glowing eyes
+[Debug  :Mask Fixes] Cached Tragedy random audio
+[Debug  :Mask Fixes] Tragedy mask: Re-assigned glowing eyes
+[Debug  :Mask Fixes] Tragedy mask: Re-assigned LOD
+[Info   : Unity Log] [F] Registering spawnables in instance.
+[Info   : Unity Log] Enabling connection callbacks in StartOfRound
+[Info   : Unity Log] Began listening to SceneManager_OnLoadComplete1 on this client
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : LethalLib] Adding 2 unlockables to unlockables list
+[Info   : LethalLib] Adding 1 items to terminal
+[Warning:BetterEmotes] Player is null, this is fine when it happens on load, however SignUI may not function properly if it repeats
+[Info   : Unity Log] item awake: LightSwitchContainer; id: 11
+[Info   : Unity Log] placedPosition: (0.00, 0.00, 0.00)
+[Info   : Unity Log] item awake: Bunkbeds; id: 15
+[Info   : Unity Log] placedPosition: (0.00, 0.00, 0.00)
+[Info   : Unity Log] item awake: FileCabinet; id: 8
+[Info   : Unity Log] placedPosition: (0.00, 0.00, 0.00)
+[Info   : Unity Log] item awake: StorageCloset; id: 7
+[Info   : Unity Log] placedPosition: (0.00, 0.00, 0.00)
+[Info   : Unity Log] item awake: Terminal; id: 16
+[Info   : Unity Log] placedPosition: (0.00, 0.00, 0.00)
+[Info   :MoreCompany] Resizing arrays from 4 to 32 with difference of 28
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (4)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (5)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (6)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (7)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (8)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (9)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (10)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (11)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (12)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (13)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (14)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (15)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (16)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (17)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (18)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (19)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (20)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (21)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (22)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (23)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (24)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (25)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (26)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (27)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (28)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (29)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (30)
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncVRState to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SignEmoteText to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   :RuntimeNetcodeRPCValidator] Successfully added SyncAnimatorToOthers to PlayerControllerB via Awake. Triggered by plugin BetterEmotes
+[Info   : Unity Log] Called teleport function on Player (31)
+[Warning: Unity Log] damageTrigger is disabled! Netcode for GameObjects does not support spawning disabled NetworkBehaviours! The InteractTrigger component was skipped during spawn!
+[Info   : LethalLib] Found 1 prefabs to fix
+[Info   : Unity Log] 1107298560
+[Info   : Unity Log] 1107298560
+[Info   : Unity Log] level id: 0
+[Info   : Unity Log] Changing level
+[Info   :LethalLevelLoader] Refeshing Loaded Bundles Status!
+[Info   :LethalLevelLoader] Sending LoadedStatus: True To Server!
+[Info   :LethalLevelLoader] LoadedStatus Is Currently: (1 / 1)
+[Info   :LethalLevelLoader] Saving Current SelectableLevel: 41 Experimentation
+[Info   : Unity Log] Loading from data: for 41 Experimentation: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 220 Assurance: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 56 Vow: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 71 Gordion: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 61 March: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 20 Adamance: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 85 Rend: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 7 Dine: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 21 Offense: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 8 Titan: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 68 Artifice: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 44 Liquidation: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 5 Embrion: iterations at 0, starting at node #-1
+[Info   : Unity Log] Weather chance: 0.04419278; 1
+[Info   : Unity Log] Item sales percentages #0: 0
+[Info   : Unity Log] Item sales percentages #1: 0
+[Info   : Unity Log] Item sales percentages #2: 0
+[Info   : Unity Log] Item sales percentages #3: 0
+[Info   : Unity Log] Item sales percentages #4: 0
+[Info   : Unity Log] Item sales percentages #5: 0
+[Info   : Unity Log] Item sales percentages #6: 0
+[Info   : Unity Log] Item sales percentages #7: 0
+[Info   : Unity Log] Item sales percentages #8: 0
+[Info   : Unity Log] Item sales percentages #9: 0
+[Info   : Unity Log] Item sales percentages #10: 0
+[Info   : Unity Log] Item sales percentages #11: 0
+[Info   : Unity Log] Item sales percentages #12: 0
+[Info   : Unity Log] Item sales percentages #13: 0
+[Info   : Unity Log] Item sales percentages #14: 0
+[Info   : Unity Log] Item sales percentages #15: 0
+[Info   : Unity Log] Item sales percentages #16: 0
+[Info   : Unity Log] unlockable index: 0; Orange suit
+[Info   : Unity Log] item awake: ChangableSuit(Clone); id: -1
+[Warning: Unity Log] NetworkVariable is written to, but doesn't know its NetworkBehaviour yet. Are you modifying a NetworkVariable before the NetworkObject is spawned?
+[Info   : Unity Log] Suits: 1
+[Info   : Unity Log] Suit #0: 0
+[Info   : Unity Log] pos: (-2.45, 2.75, -8.41); rot: (0.00, 90.00, 0.00)
+[Info   : Unity Log] Key 'shipGrabbableItems' does not exist
+[Info   : Unity Log] Loaded vehicle ID: -1
+[Debug  :Mask Fixes] Random suit list: Added "Orange suit"
+[Debug  :Mask Fixes] Random suit list: Added "Green suit"
+[Debug  :Mask Fixes] Random suit list: Added "Hazard suit"
+[Debug  :Mask Fixes] Random suit list: Added "Pajama suit"
+[Debug  :Mask Fixes] Random suit list: Added "Purple Suit"
+[Debug  :Mask Fixes] Random suit list: Added "Bee Suit"
+[Debug  :Mask Fixes] Random suit list: Added "Bunny Suit"
+[Info   :JacobG5.JLL] [User] JLL Network Manager Initialized.
+[Info   :WaterAssetRestorer] Initializing water materials...
+[Debug  :WaterAssetRestorer] Found material 'Water_mat_04' in scene.
+[Info   :WaterAssetRestorer] Material 'Water_mat_04' search completed. Found: Yes
+[Debug  :WaterAssetRestorer] Found prefab 'CaveWaterTile'.
+[Debug  :WaterAssetRestorer] Found material 'CaveWater' in prefab 'CaveWaterTile'.
+[Info   :WaterAssetRestorer] Material 'CaveWater' search completed. Found: Yes
+[Debug  :WaterAssetRestorer] Found prefab 'PoolTile'.
+[Debug  :WaterAssetRestorer] Found material 'PoolWater' in prefab 'PoolTile'.
+[Info   :WaterAssetRestorer] Material 'PoolWater' search completed. Found: Yes
+[Info   :OpenBodyCams] Using custom camera settings from MainCamera.
+[Info   : Unity Log] Group credits: 60
+[Info   :qwbarch.Mirage] This configuration will be synced with clients: {
+  "enemies": [
+    "Masked"
+  ],
+  "totalItemWeights": 31,
+  "storeItemWeights": {
+    "Extension ladder": 1,
+    "Pro-flashlight": 10,
+    "Shovel": 15,
+    "Spray paint": 1,
+    "Stun grenade": 1,
+    "Walkie-talkie": 3
+  },
+  "disabledScrapItems": [
+    "Apparatus"
+  ],
+  "maskedMimicChance": 100,
+  "nonMaskedMimicChance": 100,
+  "minimumDelayMasked": 7000,
+  "maximumDelayMasked": 12000,
+  "minimumDelayNonMasked": 7000,
+  "maximumDelayNonMasked": 12000,
+  "maskedItemSpawnChance": 80,
+  "storeItemRollChance": 50,
+  "maskedDropStoreItemOnDeath": 0,
+  "maskedDropScrapItemOnDeath": 100,
+  "emitFlashlightChance": 50,
+  "scrapValueMultiplier": 1.0,
+  "enableMimicVoiceWhileAlive": true,
+  "enableRecordVoiceWhileDead": false,
+  "enableArmsOut": false,
+  "enableMaskTexture": false,
+  "enableRadarSpin": false,
+  "mimicVoiceWhileHiding": false,
+  "copyMaskedVisuals": true,
+  "enablePlayerNames": true
+}
+[Warning: Unity Log] Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+[Warning:LethalLevelLoader] Disabling LethalLib Dungeon.RoundManager_Start() Function To Prevent Conflicts
+[Info   :MoreCompany] Setting initial volume for 0 to 16
+[Info   :MoreCompany] Setting initial volume for 1 to 16
+[Info   :MoreCompany] Setting initial volume for 2 to 16
+[Info   :MoreCompany] Setting initial volume for 3 to 16
+[Info   :qwbarch.Mirage] Adjusting spawn weights for masked enemies:
+Level: 41 Experimentation. Weight: 2. SpawnChance: 0.70%
+Level: 220 Assurance. Weight: 3. SpawnChance: 0.72%
+Level: 56 Vow. Weight: 3. SpawnChance: 0.72%
+Level: 71 Gordion. Weight: 1. SpawnChance: 1.96%
+Level: 61 March. Weight: 2. SpawnChance: 0.54%
+Level: 20 Adamance. Weight: 3. SpawnChance: 0.65%
+Level: 85 Rend. Weight: 3. SpawnChance: 0.66%
+Level: 7 Dine. Weight: 1. SpawnChance: 0.62%
+Level: 21 Offense. Weight: 2. SpawnChance: 0.70%
+Level: 8 Titan. Weight: 4. SpawnChance: 0.66%
+Level: 68 Artifice. Weight: 6. SpawnChance: 0.50%
+Level: 44 Liquidation. Weight: 3. SpawnChance: 0.52%
+Level: 5 Embrion. Weight: 2. SpawnChance: 0.51%
+[Info   : Unity Log] planet mold states length: $13
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/LightSwitchContainer/PlacementCollider"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/Cube"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/AnimatedShipDoor/HangarDoorLeft (1)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/ShipBottomColliders/Cube (1)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/ControlDesk.001"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/ShipBottomColliders/Cube (3)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/ShipBottomColliders/Cube (7)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/StorageCloset/Cube.000/Cube"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/ShipBottomColliders/Cube (6)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/ShipBottomColliders/Cube (8)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/ShipBottomColliders/Cube (5)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/ShipBottomColliders/Cube (4)"
+[Info   : Unity Log] Item spawning: Clipboard Phonebook ; item parent : HangarShip (UnityEngine.Transform)
+[Info   : Unity Log] Start falling position: (8.38, 1.15, -5.49)
+[Info   : Unity Log] Called teleport function on Player
+[Info   : Unity Log] Taking control of player Player and enabling camera!
+[Info   : Unity Log] Called teleport function on Player (1)
+[Info   : Unity Log] Called teleport function on Player (2)
+[Info   : Unity Log] Called teleport function on Player (3)
+[Info   : Unity Log] Called teleport function on Player (4)
+[Info   : Unity Log] Called teleport function on Player (5)
+[Info   : Unity Log] Called teleport function on Player (6)
+[Info   : Unity Log] Called teleport function on Player (7)
+[Info   : Unity Log] Called teleport function on Player (8)
+[Info   : Unity Log] Called teleport function on Player (9)
+[Info   : Unity Log] Called teleport function on Player (10)
+[Info   : Unity Log] Called teleport function on Player (11)
+[Info   : Unity Log] Called teleport function on Player (12)
+[Info   : Unity Log] Called teleport function on Player (13)
+[Info   : Unity Log] Called teleport function on Player (14)
+[Info   : Unity Log] Called teleport function on Player (15)
+[Info   : Unity Log] Called teleport function on Player (16)
+[Info   : Unity Log] Called teleport function on Player (17)
+[Info   : Unity Log] Called teleport function on Player (18)
+[Info   : Unity Log] Called teleport function on Player (19)
+[Info   : Unity Log] Called teleport function on Player (20)
+[Info   : Unity Log] Called teleport function on Player (21)
+[Info   : Unity Log] Called teleport function on Player (22)
+[Info   : Unity Log] Called teleport function on Player (23)
+[Info   : Unity Log] Called teleport function on Player (24)
+[Info   : Unity Log] Called teleport function on Player (25)
+[Info   : Unity Log] Called teleport function on Player (26)
+[Info   : Unity Log] Called teleport function on Player (27)
+[Info   : Unity Log] Called teleport function on Player (28)
+[Info   : Unity Log] Called teleport function on Player (29)
+[Info   : Unity Log] Called teleport function on Player (30)
+[Info   : Unity Log] Called teleport function on Player (31)
+[Info   : Unity Log] Starting voice tracking for player: MeroZy
+[Info   :LethalPhones] New phone for object: 157
+[Info   :MoreCompany] Server received 4 cosmetics from 0 | Request All: True
+[Info   :MoreCompany] Sending 4 cosmetics to the server | Request All: True
+[Info   :OpenBodyCams] Creating a new camera for Cube.001.
+[Info   : Unity Log] !!!! ENABLING CAMERA FOR PLAYER: Player
+[Info   : Unity Log] !!!! connectedPlayersAmount: 0
+[Info   : Unity Log] Has beta?: {hasBeta}
+[Info   : Unity Log] Has beta save data: True
+[Info   : Unity Log] global startposition falltoground for object ClipboardPhoneBook(Clone): (9.65, 1.43, -12.99)
+[Info   : Unity Log] Item Clipboard Phonebook landed on : ControlDesk / ControlDesk
+[Info   : Unity Log] radar target index 0
+[Info   : Unity Log] [F] Registering spawnables in instance 'delayed'.
+[Info   : Unity Log] radar target index 0
+[Info   : Unity Log] radar target index 1
+[Info   : Unity Log] radar target index 2
+[Info   : Unity Log] radar target index 3
+[Info   : Unity Log] radar target index 4
+[Info   : Unity Log] radar target index 5
+[Info   : Unity Log] radar target index 6
+[Info   : Unity Log] radar target index 7
+[Info   : Unity Log] radar target index 8
+[Info   : Unity Log] radar target index 9
+[Info   : Unity Log] radar target index 10
+[Info   : Unity Log] radar target index 11
+[Info   : Unity Log] radar target index 12
+[Info   : Unity Log] radar target index 13
+[Info   : Unity Log] radar target index 14
+[Info   : Unity Log] radar target index 15
+[Info   : Unity Log] radar target index 16
+[Info   : Unity Log] radar target index 17
+[Info   : Unity Log] radar target index 18
+[Info   : Unity Log] radar target index 19
+[Info   : Unity Log] radar target index 20
+[Info   : Unity Log] radar target index 21
+[Info   : Unity Log] radar target index 22
+[Info   : Unity Log] radar target index 23
+[Info   : Unity Log] radar target index 24
+[Info   : Unity Log] radar target index 25
+[Info   : Unity Log] radar target index 26
+[Info   : Unity Log] radar target index 27
+[Info   : Unity Log] radar target index 28
+[Info   : Unity Log] radar target index 29
+[Info   : Unity Log] radar target index 30
+[Info   : Unity Log] radar target index 31
+[Info   : Unity Log] radar target index 0
+[Info   : Unity Log] radar target index 1
+[Info   : Unity Log] radar target index 2
+[Info   : Unity Log] radar target index 3
+[Info   : Unity Log] radar target index 4
+[Info   : Unity Log] radar target index 5
+[Info   : Unity Log] radar target index 6
+[Info   : Unity Log] radar target index 7
+[Info   : Unity Log] radar target index 8
+[Info   : Unity Log] radar target index 9
+[Info   : Unity Log] radar target index 10
+[Info   : Unity Log] radar target index 11
+[Info   : Unity Log] radar target index 12
+[Info   : Unity Log] radar target index 13
+[Info   : Unity Log] radar target index 14
+[Info   : Unity Log] radar target index 15
+[Info   : Unity Log] radar target index 16
+[Info   : Unity Log] radar target index 17
+[Info   : Unity Log] radar target index 18
+[Info   : Unity Log] radar target index 19
+[Info   : Unity Log] radar target index 20
+[Info   : Unity Log] radar target index 21
+[Info   : Unity Log] radar target index 22
+[Info   : Unity Log] radar target index 23
+[Info   : Unity Log] radar target index 24
+[Info   : Unity Log] radar target index 25
+[Info   : Unity Log] radar target index 26
+[Info   : Unity Log] radar target index 27
+[Info   : Unity Log] radar target index 28
+[Info   : Unity Log] radar target index 29
+[Info   : Unity Log] radar target index 30
+[Info   : Unity Log] radar target index 31
+[Info   : Unity Log] radar target index 0
+[Info   : Unity Log] radar target index 1
+[Info   : Unity Log] radar target index 2
+[Info   : Unity Log] radar target index 3
+[Info   : Unity Log] radar target index 4
+[Info   : Unity Log] radar target index 5
+[Info   : Unity Log] radar target index 6
+[Info   : Unity Log] radar target index 7
+[Info   : Unity Log] radar target index 8
+[Info   : Unity Log] radar target index 9
+[Info   : Unity Log] radar target index 10
+[Info   : Unity Log] radar target index 11
+[Info   : Unity Log] radar target index 12
+[Info   : Unity Log] radar target index 13
+[Info   : Unity Log] radar target index 14
+[Info   : Unity Log] radar target index 15
+[Info   : Unity Log] radar target index 16
+[Info   : Unity Log] radar target index 17
+[Info   : Unity Log] radar target index 18
+[Info   : Unity Log] radar target index 19
+[Info   : Unity Log] radar target index 20
+[Info   : Unity Log] radar target index 21
+[Info   : Unity Log] radar target index 22
+[Info   : Unity Log] radar target index 23
+[Info   : Unity Log] radar target index 24
+[Info   : Unity Log] radar target index 25
+[Info   : Unity Log] radar target index 26
+[Info   : Unity Log] radar target index 27
+[Info   : Unity Log] radar target index 28
+[Info   : Unity Log] radar target index 29
+[Info   : Unity Log] radar target index 30
+[Info   : Unity Log] radar target index 31
+[Info   : Unity Log] Disconnect callback called
+[Info   : Unity Log] Is server: True; ishost: True; isConnectedClient: False
+[Info   : Unity Log] Disconnect callback called in gamenetworkmanager; disconnecting clientId: 0
+[Info   : Unity Log] Disconnect callback called for local client; ignoring.
+[Info   : Unity Log] Leaving current lobby
+[Info   : Unity Log] Disconnecting and setting networkobjects to destroy with owner

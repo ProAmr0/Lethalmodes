@@ -1,0 +1,10 @@
+﻿{
+  "name": "MoreHead",
+  "version_number": "1.2.6",
+  "website_url": "",
+  "description": "Simple cosmetics, joy for you.",
+  "dependencies": [	
+    "notnotnotswipez-MoreCompany-1.8.1",
+	"HGG-JigglePhysicsPlugin-1.1.2"
+  ]
+}
