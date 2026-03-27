@@ -1,0 +1,158 @@
+[Message:   BepInEx] BepInEx 5.4.23.5 - Lethal Company (10/27/2025 1:19:38 AM)
+[Info   :   BepInEx] Running under Unity v2022.3.62.7762112
+[Info   :   BepInEx] CLR runtime version: 4.0.30319.42000
+[Info   :   BepInEx] Supports SRE: True
+[Info   :   BepInEx] System platform: Bits64, Windows
+[Message:   BepInEx] Preloader started
+[Info   :   BepInEx] Loaded 1 patcher method from [BepInEx.Preloader 5.4.23.5]
+[Info   :   BepInEx] Loaded 1 patcher method from [0.com.github.MonoDetour.BepInEx.5 0.7.13.0]
+[Info   :   BepInEx] Loaded 1 patcher method from [BepInEx.MonoMod.HookGenPatcher 1.2.1.0]
+[Info   :   BepInEx] 3 patcher plugins loaded
+[Info   :   Console] [MonoMod] 
+[Info   :   Console] Reading input file into module.
+[Info   :HookGenPatcher] Starting HookGenerator
+[Info   :HookGenPatcher] Done.
+[Info   :   Console] [MonoMod] 
+[Info   :   Console] Reading input file into module.
+[Info   :HookGenPatcher] Starting HookGenerator
+[Info   :HookGenPatcher] Done.
+[Info   :   Console] [MonoMod] 
+[Info   :   Console] Reading input file into module.
+[Info   :HookGenPatcher] Starting HookGenerator
+[Info   :HookGenPatcher] Done.
+[Info   :   Console] [MonoMod] 
+[Info   :   Console] Reading input file into module.
+[Info   :HookGenPatcher] Starting HookGenerator
+[Info   :HookGenPatcher] Done.
+[Info   :   Console] [MonoMod] 
+[Info   :   Console] Reading input file into module.
+[Info   :HookGenPatcher] Starting HookGenerator
+[Info   :HookGenPatcher] Done.
+[Info   :   Console] [MonoMod] 
+[Info   :   Console] Reading input file into module.
+[Info   :HookGenPatcher] Starting HookGenerator
+[Info   :HookGenPatcher] Done.
+[Info   :   BepInEx] Patching [UnityEngine.CoreModule] with [BepInEx.Chainloader]
+[Message:   BepInEx] Preloader finished
+[Message:   BepInEx] Chainloader ready
+[Message:   BepInEx] Chainloader started
+[Info   :   BepInEx] 5 plugins to load
+[Info   :   BepInEx] Loading [Lethal Company Input Utils 0.7.12]
+[Info   :Lethal Company Input Utils] Registered InputUtilsExtendedMouse Layout Override!
+[Info   :Lethal Company Input Utils] InputUtils 0.7.12 has finished loading!
+[Info   :   BepInEx] Loading [LethalLib 1.1.1]
+[Info   : LethalLib] LethalLib loaded!!
+[Info   :   BepInEx] Loading [FootballEntity 1.1.13]
+[Info   : Unity Log] [F] Loaded.
+[Info   :   BepInEx] Loading [LethalPhones 1.3.20]
+[Info   :LethalPhones] Loading LethalPhones Version 1.3.20
+[Info   :LethalPhones] Loading Assets...
+[Info   :LethalPhones] Loading default phone customization...
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.bee
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.blue
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.bunny
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.casinonights
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.cityrug
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.default
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.goku
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.green
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.hazard
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.killer
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.kitten
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.lego
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.missing
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.pacman
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.pajama
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.pastel
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.punk
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.purple
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.red
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.redshirt
+[Info   :LethalPhones] Loaded skin customization: lethalphones.customizations.rust
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.babybuddy
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.beehive
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.brackenbuddy
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.buggybuddy
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.coilbuddy
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.cruiser
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.default
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.egg
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.eggbigeyes
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.egglongarms
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.eggsmallbeak
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.fuzzydice
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.masked
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.phonecharm
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.pridebi
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.pridelesbian
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.pridemlm
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.pridenonbinary
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.pridepan
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.pridepride
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.prideprogress
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.pridetrans
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.shovel
+[Info   :LethalPhones] Loaded charm customization: lethalphones.customizations.wriststrap
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.babyhotline
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.beethoven
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.boombox
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.callmemaybe
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.caramelldansen
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.crazyfrog
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.darude
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.default
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.drowning
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.lambda_boombox5
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.lambda_delivery
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.nevergonnagiveyouup
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.nokiamozart
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.nokiatoreador
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.pacman_dubstep
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.reactor
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.ribs
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.skype
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.whatsnewpussycat
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.wndrwll
+[Info   :LethalPhones] Loaded ringtone customization: lethalphones.customizations.wonderwall
+[Info   :LethalPhones] Loading user phone customization...
+[Info   :LethalPhones] Applying patches...
+[Info   :LethalPhones] Patches applied
+[Info   :LethalPhones] Setting up AudioSource Hook
+[Info   :   BepInEx] Loading [MoreCompany 1.12.0]
+[Info   :MoreCompany] Loading MoreCompany...
+[Info   :MoreCompany] Loading SETTINGS...
+[Info   :MoreCompany] Checking: E:\Games\new\Lethal Company\BepInEx\plugins/MoreCompanyCosmetics
+[Info   :MoreCompany] Loading COSMETICS...
+[Info   :MoreCompany] Loading DEFAULT COSMETICS...
+[Info   :MoreCompany] Loaded cosmetic: builtin.3dglasses from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.bunnyears from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.denimhat from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.fancyglasses from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.partyglasses from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.gunholster from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.hardhat from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.jesterhat from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.kittyears from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.mimemask from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.fancypants from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.outoforder from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.partyhat from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.plaguemask from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.propellerhat from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.eyeballs from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.rudolph from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.santahat from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.slimething from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.tophat from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loaded cosmetic: builtin.watch from bundle: morecompany.cosmetics
+[Info   :MoreCompany] Loading USER COSMETICS...
+[Info   :MoreCompany] Loaded MoreCompany FULLY
+[Message:   BepInEx] Chainloader startup complete
+[Info   : Unity Log] Saving changed settings
+[Info   : Unity Log] subcribing to steam callbacks
+[Info   :MoreCompany] LANMenu startLAN Patched
+[Info   : Unity Log] file vers: 45 not compatible; 73
+[Info   : Unity Log] Displaying menu notification: Some of your save files may not be compatible with version 73 and may be corrupted if you play them.
+[Info   : Unity Log] Returning week num: 119
+[Info   : Unity Log] week num: 119
+[Info   :LethalPhones] Injecting phone customization menu into main menu...
